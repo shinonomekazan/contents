@@ -11,6 +11,7 @@ footer: Copyright © 2019 Shinonomekazan Co., Ltd.
 
 ## 記事など
 
+- [東雲火山ベトナムを終了します](/shinonomekazan-vietnam-close.md)
 - [家族向けのTODO管理サイト](/family-todo.md)
 - [JACKEYES 7月のトロイメライリリースに寄せて](/jackeyes.md)
 - [東雲火山ベトナムを設立しました](/shinonomekazan-vietnam.html)

@@ -72,6 +72,14 @@ enable_page_level_ads: true
 				title: "会社に関する記事",
 				children: [
 					{
+						title: "東雲火山ベトナムを終了します",
+						path: "/shinonomekazan-vietnam-close.html",
+					},
+					{
+						title: "東雲火山ベトナムを設立しました",
+						path: "/shinonomekazan-vietnam.html",
+					},
+					{
 						title: "創業前後のチェックリストと東雲火山の現在地",
 						path: "/checklist.html",
 					},
